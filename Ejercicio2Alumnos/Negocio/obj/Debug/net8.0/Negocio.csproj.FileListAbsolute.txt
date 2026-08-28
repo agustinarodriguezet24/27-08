@@ -1,0 +1,4 @@
+C:\Users\PC-1\Documents\Ejercicio2Alumnos\Negocio\obj\Debug\net8.0\Negocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\Documents\Ejercicio2Alumnos\Negocio\obj\Debug\net8.0\Negocio.AssemblyInfoInputs.cache
+C:\Users\PC-1\Documents\Ejercicio2Alumnos\Negocio\obj\Debug\net8.0\Negocio.AssemblyInfo.cs
+C:\Users\PC-1\Documents\Ejercicio2Alumnos\Negocio\obj\Debug\net8.0\Negocio.csproj.CoreCompileInputs.cache
